@@ -1,0 +1,38 @@
+[
+  {
+    "stableId": "ctx-athlete-profile",
+    "label": "Athlete Profile",
+    "placeholder": "Age, height, weight, training age, equipment access, strength/endurance metrics, targets, limitations, recovery profile…",
+    "value": ""
+  },
+  {
+    "stableId": "ctx-athlete-program",
+    "label": "Training Program",
+    "placeholder": "Weekly structure, non-negotiables (session types, volumes, intensities), prehab routine, recovery protocols, fueling strategy…",
+    "value": ""
+  },
+  {
+    "stableId": "ctx-athlete-calendar",
+    "label": "Race Calendar & Macrocycle",
+    "placeholder": "Macrocycle phases, confirmed race dates with goals, performance roadmap, periodization strategy…",
+    "value": ""
+  },
+  {
+    "stableId": "ctx-athlete-logs",
+    "label": "Training Logs",
+    "placeholder": "Recent training sessions (last 4-8 weeks): date, session type, key metrics, verdicts, recovery notes…",
+    "value": ""
+  },
+  {
+    "stableId": "ctx-executive-profile",
+    "label": "Executive Profile",
+    "placeholder": "Name, preferred address, companies owned, clients, role priorities, daily habits, tag taxonomy for calendar/reminders…",
+    "value": ""
+  },
+  {
+    "stableId": "ctx-health-background",
+    "label": "Health Background",
+    "placeholder": "Known conditions, medications, allergies, dietary restrictions, sleep habits, baseline metrics, health goals…",
+    "value": ""
+  }
+]

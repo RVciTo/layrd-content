@@ -1,0 +1,64 @@
+[
+  {
+    "stableId": "privacy-minimal",
+    "name": "Minimal Sharing",
+    "rules": [
+      {
+        "field": "eventTitle",
+        "action": "redact"
+      },
+      {
+        "field": "eventLocation",
+        "action": "redact"
+      },
+      {
+        "field": "eventAttendees",
+        "action": "redact"
+      },
+      {
+        "field": "reminderTitle",
+        "action": "redact"
+      }
+    ]
+  },
+  {
+    "stableId": "privacy-health-only",
+    "name": "Health Only",
+    "rules": [
+      {
+        "field": "eventTitle",
+        "action": "redact"
+      },
+      {
+        "field": "eventLocation",
+        "action": "redact"
+      },
+      {
+        "field": "eventAttendees",
+        "action": "redact"
+      },
+      {
+        "field": "reminderTitle",
+        "action": "redact"
+      },
+      {
+        "field": "reminderNotes",
+        "action": "redact"
+      }
+    ]
+  },
+  {
+    "stableId": "privacy-work-safe",
+    "name": "Work Safe",
+    "rules": [
+      {
+        "field": "eventAttendees",
+        "action": "anonymize"
+      },
+      {
+        "field": "reminderNotes",
+        "action": "redact"
+      }
+    ]
+  }
+]
